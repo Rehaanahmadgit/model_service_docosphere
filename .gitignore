@@ -1,0 +1,23 @@
+# Environment
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+
+# Models (large files)
+models/*.onnx
+
+# Build artifacts
+dist/
+build/
+*.spec.bak
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
