@@ -1,0 +1,8 @@
+# ONNX model files for the face-recognition attendance service.
+#
+# Current models:
+#   detector.onnx   – YuNet face detection (OpenCV model zoo, 227 KB)
+#   recognizer.onnx – MobileFaceNet w600k_mbf (InsightFace buffalo_sc, 13 MB)
+#
+# Both models auto-detect tensor names on load, so they can be swapped
+# for any ONNX model with the same input conventions (3×112×112 float).
